@@ -1,0 +1,47 @@
+[
+  {
+    "ticket_id": "TCK-1001",
+    "customer_email": "alice@company.com",
+    "subject": "VPN Error 720 on macOS",
+    "description": "Unable to connect to corporate VPN after OS update.",
+    "priority": "P2",
+    "status": "in_progress",
+    "resolution_note": "Assigned to network operations; awaiting client log upload.",
+    "created_at": "2026-12-10T09:15:00+00:00",
+    "updated_at": "2026-12-10T10:00:00+00:00"
+  },
+  {
+    "ticket_id": "TCK-1002",
+    "customer_email": "bob@company.com",
+    "subject": "Locked out of SSO portal",
+    "description": "Account locked after password reset attempt.",
+    "priority": "P2",
+    "status": "open",
+    "resolution_note": "",
+    "created_at": "2026-12-11T11:30:00+00:00",
+    "updated_at": "2026-12-11T11:30:00+00:00"
+  },
+  {
+    "ticket_id": "TCK-1003",
+    "customer_email": "carol@company.com",
+    "subject": "Request JetBrains PyCharm Pro license",
+    "description": "Need IDE license for backend team onboarding.",
+    "priority": "P3",
+    "status": "resolved",
+    "resolution_note": "License provisioned and assigned to carol@company.com.",
+    "created_at": "2026-12-08T08:00:00+00:00",
+    "updated_at": "2026-12-09T14:20:00+00:00"
+  },
+  {
+    "ticket_id": "TCK-1004",
+    "customer_email": "dave@company.com",
+    "subject": "Production webhook 401 signature failure",
+    "description": "X-Signature-256 verification failing on sandbox endpoint.",
+    "priority": "P1",
+    "status": "open",
+    "resolution_note": "",
+    "created_at": "2026-12-12T16:45:00+00:00",
+    "updated_at": "2026-12-12T16:45:00+00:00"
+  }
+]
+

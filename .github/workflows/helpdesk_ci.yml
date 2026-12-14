@@ -1,0 +1,48 @@
+name: Helpdesk Agent Evaluation & Security CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  helpdesk-agent-eval-ci:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r activity_05_mini_project_2/requirements.txt
+
+      - name: Run Activity 05 automated tests (offline mode)
+        env:
+          LLM_MODE: local
+        run: |
+          pytest activity_05_mini_project_2/tests -v
+
+      - name: Run Evaluation Suite and enforce thresholds
+        env:
+          LLM_MODE: local
+        run: |
+          python activity_05_mini_project_2/evaluations/run_evals.py --mode local --enforce-thresholds
+
+      - name: Upload Evaluation Report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: helpdesk-evaluation-report
+          path: |
+            activity_05_mini_project_2/outputs/evaluation_report.json
+            activity_05_mini_project_2/outputs/evaluation_report.md
+            activity_05_mini_project_2/outputs/optimization_comparison.json
+

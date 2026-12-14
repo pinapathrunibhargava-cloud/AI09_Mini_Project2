@@ -1,0 +1,51 @@
+[
+  {
+    "article_id": "KB-001",
+    "title": "VPN Connection Troubleshooting",
+    "category": "network",
+    "content": "If the corporate VPN fails to connect with Error 720 or timeout, verify your internet connection, restart the WireGuard/OpenVPN client, and re-authenticate with your FIDO2 hardware key or TOTP app. SMS OTP is disabled for VPN access."
+  },
+  {
+    "article_id": "KB-002",
+    "title": "SSO and MFA Account Lockout",
+    "category": "security",
+    "content": "Accounts automatically lock for 15 minutes after 5 consecutive failed SSO login attempts. Employees can wait 15 minutes or request an IT unlock ticket (P2 priority if blocking production work). Never share passwords or MFA recovery codes."
+  },
+  {
+    "article_id": "KB-003",
+    "title": "Support Ticket Priority & SLA Matrix",
+    "category": "operations",
+    "content": "P1 (Critical Outage): 15-minute initial response SLA, updates every 30 minutes. P2 (Degraded Service / Blocked Work): 2-hour response SLA. P3 (Standard Request / How-to): 1 business day SLA. P4 (Low / Enhancement): 3 business days SLA."
+  },
+  {
+    "article_id": "KB-004",
+    "title": "Casual and Sick Leave Entitlement",
+    "category": "hr",
+    "content": "Full-time employees receive 12 days of casual leave and 8 days of sick leave per year. Planned casual leave must be requested at least 3 working days in advance and approved by the reporting manager."
+  },
+  {
+    "article_id": "KB-005",
+    "title": "Laptop Hardware Replacement Policy",
+    "category": "hardware",
+    "content": "Employees experiencing battery swelling, keyboard failure, or screen damage should file a P2 hardware ticket with their asset tag. IT provides loaner laptops within 4 business hours for verified P2 hardware failures."
+  },
+  {
+    "article_id": "KB-006",
+    "title": "Password Complexity & Rotation Standard",
+    "category": "security",
+    "content": "Company passwords must be at least 14 characters long using uppercase letters, lowercase letters, numbers, and special characters. Passwords must be rotated immediately upon suspected compromise."
+  },
+  {
+    "article_id": "KB-007",
+    "title": "API Sandbox Webhook Verification",
+    "category": "platform",
+    "content": "Webhook payloads in sandbox must include an HMAC-SHA256 signature in the X-Signature-256 header. Signatures older than 5 minutes are rejected to prevent replay attacks."
+  },
+  {
+    "article_id": "KB-008",
+    "title": "Expense & Software License Requests",
+    "category": "operations",
+    "content": "New software license requests require manager approval and a P3 helpdesk ticket specifying the tool name, business justification, and cost center."
+  }
+]
+
